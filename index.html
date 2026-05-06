@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Soundharya ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        overflow-x: hidden;
+        text-align: center;
+        color: white;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-top: 20px;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #fff; }
+        to { text-shadow: 0 0 30px #ff4da6; }
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .image-box img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 5px solid white;
+        box-shadow: 0 0 20px pink;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+
+    .message {
+        margin-top: 20px;
+        font-size: 1.2em;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+        background: rgba(0,0,0,0.2);
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        font-size: 20px;
+        animation: rise 5s linear infinite;
+        color: red;
+    }
+
+    @keyframes rise {
+        0% { transform: translateY(0) scale(1); opacity: 1; }
+        100% { transform: translateY(-1000px) scale(1.5); opacity: 0; }
+    }
+
+    footer {
+        margin-top: 30px;
+        font-size: 0.9em;
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Soundharya ❤️ 🎉</h1>
+
+<div class="container">
+
+    <div class="image-box">
+        <!-- Replace this with her eye image -->
+        <img src="eye.jpg" alt="Her Eyes">
+    </div>
+
+    <div class="message">
+        <p>✨ You are very pretty... your eyes say everything ✨</p>
+
+        <p>
+        You have attitude... but it's real and straightforward.  
+        That's what makes you special.
+        </p>
+
+        <p>
+        But in your life... the saddest part is me.  
+        I'm really sorry for everything.
+        </p>
+
+        <p style="color: #ffd6e7;">
+        Nee ennaiya oru ala kooda mathikka matta thaa...  
+        Aana na un life la vanthu periya thappu pannitta...  
+        Sorry 💔
+        </p>
+
+        <p>
+        Still... I wish you happiness, peace, and a beautiful life ahead.  
+        Happy Birthday once again ❤️
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    Made with ❤️ on May 08, 2026
+</footer>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * window.innerWidth + "px";
+        heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
